@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, viewport-fit=cover,initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V30</title><link rel="canonical" href="https://dev-singhal.github.io/deliver-anyway/">
+<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, viewport-fit=cover,initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V31</title><link rel="canonical" href="https://dev-singhal.github.io/deliver-anyway/">
 <meta name="description" content="Race through Kadal Bay, pull off midair tricks and deliver everything from pizza to a live monkey. Play free in your browser.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Deliver Anyway • An open-world delivery game">
@@ -239,4 +239,33 @@ article{padding:18px}.ride23{gap:6px;font-size:13px}.ride23 span{font-size:10px}
 @media(max-width:335px){.mobile29 #hud #goal{left:53%;width:49vw}}
 
 
-</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script src="./game-v30.js"></script></body></html>
+#ui:has(.crew31){background:radial-gradient(ellipse at 50% 28%,#35516b,#101d2f 80%)}
+#ui .choose31{display:flex;align-items:center;gap:10px;width:100%;padding:8px 12px;margin:9px 0;background:#142f43;color:white;border:1px solid #ffffff42;border-radius:14px;font-size:15px}
+.choose31 span{margin-left:auto;color:#7df5d4;font-size:13px}
+.choose31 i,.roster31 i{display:block;width:30px;height:26px;border-radius:16px 16px 7px 7px;background:linear-gradient(155deg,#fff7,transparent 50%),linear-gradient(var(--a) 48%,#142738 49% 70%,var(--b) 71%);box-shadow:inset 0 0 0 2px #fff4}
+#ui .crew31{width:min(440px,96vw);padding:16px;background:#102638;color:white;display:grid;gap:12px;border-radius:24px;overflow:auto}
+.crew31 header,.line31{display:flex;align-items:center;justify-content:space-between}
+.crew31 header h2{margin:3px 0 0;font-size:30px;color:white;line-height:1}
+.crew31 small,.line31 span{color:#93e8db;font-size:12px;font-weight:700}
+.crew31 header button,.stage31 button{width:42px;height:42px;padding:0;display:grid;place-items:center;border-radius:50%;background:#163349de;color:white;font-size:20px}
+.stage31{position:relative;height:clamp(206px,40dvh,354px);border-radius:18px;background:radial-gradient(ellipse 23% 3% at 50% 93%,#883d4760,transparent),linear-gradient(#78cae2,#ffdfac 54%,#ffad80 73%,#ffcf9a 73%,#ffbd8b);overflow:hidden}
+#ui #model31{position:relative;width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab}
+.stage31 button{position:absolute;top:43%;left:9px}
+.stage31 button+button{left:auto;right:9px}
+.stage31 .flip31{top:auto;bottom:8px;width:auto;height:34px;padding:0 12px;font-size:13px;border-radius:24px}
+.line31 strong{font-size:26px}
+.roster31{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#ui .roster31 button{background:#213f56;color:white;border:2px solid transparent;font-size:14px;padding:7px 0;display:grid;justify-items:center;gap:5px;border-radius:12px}
+#ui .roster31 [aria-pressed=true]{border-color:#ffcc49;background:#365369;color:#ffde79}
+#ui .crew31 .go{width:100%;margin:0;padding:10px;background:#ffd24e;color:#102638;font-size:20px}
+@media(max-height:550px) and (min-width:560px){
+#ui .crew31{width:min(690px,97vw);grid-template-columns:45% 1fr;gap:8px 16px;padding:10px}
+.stage31{grid-area:1/1/5/2;height:100%;min-height:220px}
+.crew31 header h2{font-size:24px}
+#ui .intro .choose31{padding:4px 10px;margin:4px 0}
+}
+.stage31{isolation:isolate}
+#ui #model31{position:absolute;inset:0}
+@media(max-height:550px) and (min-width:560px){#ui .stage31{min-height:min(76dvh,290px)}}
+
+</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script src="./game-v31.js"></script></body></html>
