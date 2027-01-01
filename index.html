@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V26</title><style>
+<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V27</title><style>
 *{box-sizing:border-box;touch-action:none;user-select:none}body{margin:0;background:#ffdfba;color:#273d43;font:600 15px system-ui;overflow:hidden}canvas,#ui,#hud{position:absolute;inset:0;width:100%;height:100%}#ui{display:flex;align-items:center;padding:4vw;background:linear-gradient(90deg,#53362f55,transparent 70%)}#ui:empty,#hud:empty{display:none}
 article{background:#fff8e8f7;border:2px solid #fffdf2;border-radius:28px;width:min(410px,94vw);padding:26px;box-shadow:0 15px 60px #46293338;max-height:96dvh;overflow:auto;touch-action:pan-y}article *{touch-action:pan-y}h1,h2{font:bold italic 56px/.94 Georgia;margin:16px 0;letter-spacing:-3px}h1 i{color:#ce4a28}h2{font-size:36px;letter-spacing:-1px}small{font-size:11px;text-transform:uppercase;letter-spacing:1.7px;font-weight:850;color:#39736a}p{font-size:14px;line-height:1.48;margin:12px 0}button,select{font:inherit;color:inherit;border:none;border-radius:13px;background:#efe6d2;padding:11px;cursor:pointer;transition:.15s}button:hover{filter:brightness(1.07);transform:translateY(-1px)}button.on,.go{background:#246b63;color:white}.go{background:#ce4928;font-size:17px;font-weight:750;width:100%;padding:15px;margin-top:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:6px}hr{border:0;border-top:1px dashed #bca98c;margin:16px 0}.pill,#hud button{background:#203537df;color:#fff9ea;border:1px solid #fff7df77;border-radius:18px;padding:10px 15px;box-shadow:0 4px 14px #402e2422}#hud{pointer-events:none}#hud button{pointer-events:auto}#hud b{color:#ffda7f}#hud .on{background:#bc4825}.top,.bottom{position:absolute;left:2%;right:2%;display:flex;align-items:flex-start;justify-content:space-between;gap:5px}.top{top:3%}.bottom{bottom:3%;align-items:end}.center{text-align:center}#pin,#toast{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-weight:800;background:#ffcf53;color:#42280c;padding:6px 13px;border-radius:12px;border:2px solid ivory;box-shadow:0 2px 6px #34211155}#toast{left:50%;top:30%;background:#fff4d5}#pin:after{content:"";position:absolute;left:calc(50% - 8px);bottom:-10px;border:8px solid transparent;border-top:10px solid #ffcf53;border-bottom:none}#map{position:relative;width:min(19vw,155px);height:auto;border-radius:50%;border:4px solid ivory;box-shadow:0 3px 12px #46332555}#touch{display:none}meter{width:100%;height:12px}#fleet{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}#fleet button{font-size:12px;padding:9px}
 @media(pointer:coarse),(max-width:760px){#touch{display:flex;position:absolute;bottom:2%;width:100%;justify-content:space-between}#touch button{min-width:42px;padding:14px 9px}#hud{font-size:11px}.bottom{bottom:14%}.pill,#hud button{padding:6px}#fleet button{font-size:10px;padding:6px}.keys{display:none}article{padding:18px}h1{font-size:40px}#map{width:21vw}}@media(max-height:500px){.bottom{bottom:19%}#map{width:90px}}
@@ -137,7 +137,10 @@ article{padding:18px}.ride23{gap:6px;font-size:13px}.ride23 span{font-size:10px}
 @media(max-height:540px){.intro{width:305px}.stamp,.hint23{display:none}h1{margin:4px 0 12px;font-size:14vh}.career{padding:6px 0}.launch{padding:8px 14px;font-size:20px;margin-top:9px}.duo{margin:8px 0}.dock23{top:101px}.help23{max-height:42dvh}#city canvas{width:65vh;height:65vh}}
 
 
-@font-face{font-family:Impact;src:local("Impact");font-weight:700 1000}h1,h2,.launch,.go,.payout23,#spd strong{letter-spacing:.018em}h1,h1 em{letter-spacing:.008em;-webkit-text-stroke:0}.sound19{background:#081e2d!important}.screen23{touch-action:pan-y}.try23{display:flex;gap:5px}.try23 button:first-child{min-width:0;padding-inline:8px;background:#1d4054;color:white}.status23 svg{width:44px;height:12px}.spec23{flex-wrap:wrap}@media(max-width:490px){.ride23>span{display:none}.ride23{grid-template-columns:auto 1fr auto}}</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script>
+@font-face{font-family:Impact;src:local("Impact");font-weight:700 1000}h1,h2,.launch,.go,.payout23,#spd strong{letter-spacing:.018em}h1,h1 em{letter-spacing:.008em;-webkit-text-stroke:0}.sound19{background:#081e2d!important}.screen23{touch-action:pan-y}.try23{display:flex;gap:5px}.try23 button:first-child{min-width:0;padding-inline:8px;background:#1d4054;color:white}.status23 svg{width:44px;height:12px}.spec23{flex-wrap:wrap}@media(max-width:490px){.ride23>span{display:none}.ride23{grid-template-columns:auto 1fr auto}}.titleFull27{position:relative;margin-bottom:14px}.expand27{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#102b3bec;color:#fff6d9;font-size:14px;padding:9px 13px}.expand27 .ico{color:var(--mint);width:18px;height:18px}.fallback27{position:fixed;z-index:60;top:20px;left:50%;transform:translateX(-50%);background:#132838;color:white;border-radius:12px;padding:14px}
+@media(max-height:640px){.titleFull27{position:absolute;left:calc(100% + 12px);top:20px}.titleFull27 span,.titleFull27 kbd{display:none}}
+@media(max-width:550px){.titleFull27{position:static;margin-bottom:4px}.titleFull27 button{padding:6px}}
+</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script>
 const $=id=>document.getElementById(id),ui=$('ui'),hud=$('hud'),gl=$('world').getContext('webgl',{alpha:true,antialias:true}),ctx=$('fx').getContext('2d'),PI=Math.PI,{sin,cos,abs,floor,hypot,min,max}=Math,clamp=(a,b,c)=>max(b,min(a,c))
 let seed=927,rand=()=>((seed=seed*16807%2147483647)/2147483647),pick=a=>a[floor(rand()*a.length)],W,H,F,horizon
 function blob(c,x,y,w,h,col){c.fillStyle=col;c.beginPath();c.ellipse(x,y,w,h,0,0,7);c.fill()}
@@ -1662,6 +1665,7 @@ function reset(){cancel18();hush18();count17=distance17=0;cameraDelay=steer7=0;s
 let screen23='',job23=null,stunts23=0,board23=[],anchor23=null,folded23=innerWidth<850||innerHeight<610
 try{if(localStorage.kadalFold)folded23=localStorage.kadalFold==='1'}catch{}
 const icons23={
+expand:'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5',shrink:'M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5',
 parcel:'M3 7l9-5 9 5v10l-9 5-9-5Z M3 7l9 5 9-5M12 12v10M7.5 4.5l9 5V14',
 phone:'M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2ZM10 5h4M11 19h2',
 garage:'M2 21V8l10-6 10 6v13M6 21V10h12v11M6 14h12M6 18h12',
@@ -1679,7 +1683,7 @@ const icon23=k=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d
 const cargo23=i=>`<span class="badge c${i}">${icon23(['pizza','cake','fish','balloon','flower','monkey'][i])}</span>`
 function menu(){
  reset();playing=paused=false;mode=2;v=3;screen23='title'
- ui.innerHTML=`<div class="intro">
+ ui.innerHTML=`<div class="intro"><div class="titleFull27">${screenButton27()}</div>
  <div class="stamp"><span>${icon23('parcel')}</span>KADAL BAY &nbsp; / &nbsp; COURIER CLUB</div>
  <h1>DELIVER<br><em>ANYWAY</em></h1>
  <div class="career"><b>LV ${level()}</b><span>${count} deliveries</span><strong>₹${cash}</strong></div>
@@ -1804,7 +1808,7 @@ function pause(){
  freeze23('pause')
  ui.innerHTML=`<article>${close23()}<small>Kadal Bay &nbsp; / &nbsp; ${job23?items[item]:zone([x,z])}</small><h2>Paused</h2>
  <div class="duo"><button onclick="phone23()">${icon23('phone')} ${job23?'Active job':'Nearby jobs'}</button><button onclick="garage()">${icon23('garage')} Garage</button></div>
- <details><summary>Street tricks</summary><p>Jump on a skateboard for a kickflip or on a bicycle for a tabletop. Jump pads add a full spin. </p><p>Press E by a wall to climb and again in the air to zip. Hold E near a bus on foot or skate behind an auto. Jump onto rails to grind. Land jumps for 100 points and ramp jumps for 200. Teal pads boost speed.</p></details>
+ ${screenButton27()}<details><summary>Street tricks</summary><p>Run onto a jump pad to flip. Each pad launch alternates between a backflip and a frontflip. Jump on a scooter to go hands-free or in an auto to take a selfie.</p><p>Jump on a skateboard for a kickflip or on a bicycle for a tabletop. Jump pads add a full spin. </p><p>Press E by a wall to climb and again in the air to zip. Hold E near a bus on foot or skate behind an auto. Jump onto rails to grind. Land jumps for 100 points and ramp jumps for 200. Teal pads boost speed.</p></details>
  <section class=preferences18><label><span>Slow motion on long jumps</span><input type=checkbox role=switch onchange="setting18('Slow',this.checked)" ${slow18?'checked':''}></label><label><span>Game sound</span><input type=checkbox role=switch onchange="setting18('Sound',this.checked)" ${sound18?'checked':''}></label></section><details class=sound19 open><summary>Audio mixer</summary>${sliders19()}</details><div class=row>Mouse sensitivity <input aria-label="Mouse sensitivity" type=range min=".3" max="2.5" step=".1" value="${mouseGain}" oninput="sensitivity(this.value)"></div>
  <button class="go" onclick="resume()">Resume ${icon23('arrow')}</button></article>`
 }
@@ -1814,7 +1818,7 @@ function fold23(){
  controls23()
 }
 function controls23(){
- let rows=[['WASD','Move / steer'],['X','Hold to walk'],['S','Brake / reverse'],['E','Collect / deliver / use'],['Hold E','Hitch a ride'],['Space','Jump / fly up'],['Shift','Sprint / fly down'],['Q / C','Drone up / down'],['1–6','Change ride'],['R','Recover'],['J','Job phone'],['G','Garage'],['M','City map'],['Mouse','Look around'],['Wheel','Zoom'],['F / V','Centre / portrait'],['Tab','Free cursor'],['L','Change light'],['P','Traffic paths'],['B','Compare FPS'],['Esc','Pause / settings']]
+ let rows=[['WASD','Move / steer'],['X','Hold to walk'],['S','Brake / reverse'],['E','Collect / deliver / use'],['Hold E','Hitch a ride'],['Space','Jump / fly up'],['Shift','Sprint / fly down'],['Q / C','Drone up / down'],['1–6','Change ride'],['R','Recover'],['J','Job phone'],['G','Garage'],['M','City map'],['Mouse','Look around'],['Wheel','Zoom'],['F / V','Centre / portrait'],['Tab','Free cursor'],['L','Change light'],['P','Traffic paths'],['B','Compare FPS'],['Z','Fullscreen'],['Esc','Pause / settings']]
  $('controls23').innerHTML=`<button class="bar23" aria-expanded="${!folded23}" onclick="fold23()">${icon23('pad')} Controls <kbd>H</kbd> ${folded23?'＋':'−'}</button>
  ${folded23?'':`<div class="help23">${rows.map(([k,t])=>`<div><kbd>${k}</kbd>${t}</div>`).join('')}
  <div class="tog23"><button id="sun13" aria-pressed="${gold13}" onclick="lighting13()">${gold13?'Golden hour':'Original'} · L</button><button id="paths12" aria-pressed="${inspect12}" onclick="toggle12()">${inspect12?'✓ ':''}Paths · P</button></div></div>`}`
@@ -1826,7 +1830,7 @@ function resume(){
  if(!playing)return
  screen23='';audioStart18();last=performance.now();paused=big=false;ui.innerHTML='';keys={}
  hud.innerHTML=`<div class="radar23"><canvas onclick="toggleMap()" id=map width=320 height=320></canvas><button onclick="toggleMap()"><kbd>M</kbd> Map</button></div>
- <div id=goal></div><div class="wallet23"><b>LV ${level()}</b> ₹${cash} <button aria-label="Pause" onclick="pause()">${icon23('pause')}</button></div>
+ <div id=goal></div><div class="wallet23"><b>LV ${level()}</b> ₹${cash} ${screenButton27(true)}<button aria-label="Pause" onclick="pause()">${icon23('pause')}</button></div>
  <div id=pin hidden></div><div id=toast></div><button id=act onclick="interact()"></button>
  <div class="dash23"><div id=spd></div><div id=fleet></div></div>
  <div class="dock23"><button class="jobs23" onclick="phone23()">${icon23('phone')} ${job23?'Active job':'Jobs'} <kbd>J</kbd></button><button onclick="garage()">${icon23('garage')} Garage <kbd>G</kbd></button></div>
@@ -1858,6 +1862,7 @@ if(!v&&y<.2&&wall(x,z,6.8)){vy=17;air=2;say('Wall climb');return}
 if(!v&&y>2){let u=x+sin(a)*13,w=z+cos(a)*13;if(!solid(u,w,y)){x=u;z=w;vy=2;points(150);say('Zip across!')}}
 }
 function press(k){
+if(k==='z'){toggleFull27();return}
 if(!playing){if(k==='enter')begin23();else if(k==='j')begin23('jobs');else if(k==='g')begin23('garage');return}
 if(k==='j'&&!big&&!bench11){if(paused&&screen23==='phone')resume();else phone23();return}
 if(k==='g'&&!big&&!bench11){if(paused&&screen23==='garage')resume();else garage();return}
@@ -1878,10 +1883,10 @@ if(["w","s","a","d","q","c","shift"," "].includes(k)){pending20.add(k);released2
 if(+k>0&&+k<7)swap(+k-1)
 if(k==='r'){cancel18();zoom6=1;focus6=false;recover();y=vy=speed=look=pitch=0;resetMotion();say('Back on the road')}
 if(k==='e')interact()
-if(k===' '&&(y<.05||!v&&vy===0)&&v!==5&&v!==4&&!hitch){vy=v===0?7.8:6.8;air=1;pop26(false)}
+if(k===' '&&(y<.05||!v&&vy===0)&&v!==5&&!hitch&&!trick26){vy=v===0?7.8:v===4?6.25:6.8;air=1;pop26(false)}
 }
 const key=e=>({ArrowUp:'w',ArrowDown:'s',ArrowLeft:'a',ArrowRight:'d'}[e.key]||e.key.toLowerCase())
-onkeydown=e=>{if(playing&&!paused&&[' ','ArrowUp','ArrowDown','Tab'].includes(e.key))e.preventDefault();if(!e.repeat)press(key(e))}
+onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(playing&&!paused&&[' ','ArrowUp','ArrowDown','Tab'].includes(e.key))e.preventDefault();if(!e.repeat)press(key(e))}
 let pending20=new Set(),released20=new Set()
 onkeyup=e=>{let k=key(e);if(keys[k]&&pending20.has(k))released20.add(k);else keys[k]=false}
 onblur=()=>{if(playing&&!paused&&!big)pause()}
@@ -2068,6 +2073,8 @@ function leg25(s,g){
  let lift=m*(.112+.215*r+.048*f)*arc*arc*(1.18-.59*u)*(1-b)
  let foot=[s*(.128-.042*m),.087+lift+max(.134*sin(roll),-.182*sin(roll))+b*(s===1?.23:.14),
    .015+m*d*z*(1-b)+b*(s===1?.28:-.33)]
+ let tuck=stuntPose26()?.lift||0
+ if(tuck){foot[1]+=(.61-foot[1])*tuck;foot[2]+=(.075-foot[2])*tuck;roll-=.26*tuck}
  let origin=[s*.1+sway,hip-.005-.012*s*m*sin(stride),s*.025*twist]
  let dx=foot[0]-origin[0],dy=foot[1]-origin[1],dz=foot[2]-origin[2]
  let L=GAIT25.thigh+GAIT25.shin-.001
@@ -2092,11 +2099,75 @@ function arm25(s,g,shoulder){
 
 
 // Same clock as gravity. Rendering never changes steering, contacts or camera heading.
+let nextFlip27=-1,photo27=null,shotTime27=-10
+function snapshot27(cx,ch,cz,si,co){
+ let t=trick26
+ if(v!==4||!t||t.shot||t.elapsed<t.duration*.45)return
+ t.shot=true
+ // A single in-engine view from the driver's phone. Never accesses the device camera.
+ let n=min(384,gl.drawingBufferWidth,gl.drawingBufferHeight)
+ if(!n)return
+ let lens=a+.52,c=cos(lens),s=sin(lens)
+ gl.enable(gl.SCISSOR_TEST);gl.scissor(0,0,n,n);gl.viewport(0,0,n,n)
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.uniform3f(camU,x+.313*cs+.858*sn,y+1.553,z-.313*sn+.858*cs)
+ gl.uniform4f(viewU,-s,-c,1.39,1.39);gl.uniform2f(tiltU,cos(.186),sin(.186))
+ for(let id of ['pos','col','uv'])gl.enableVertexAttribArray(gl.getAttribLocation(pr,id))
+ drawAvatar()
+ if(!photo27)photo27=document.createElement('canvas')
+ photo27.width=photo27.height=n
+ let q=photo27.getContext('2d')
+ q.fillStyle='#ffcb8d';q.fillRect(0,0,n,n)
+ q.drawImage($('world'),0,gl.drawingBufferHeight-n,n,n,0,0,n,n)
+ shotTime27=time
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.disable(gl.SCISSOR_TEST);gl.viewport(0,0,gl.drawingBufferWidth,gl.drawingBufferHeight)
+ gl.uniform3f(camU,cx,ch,cz);gl.uniform4f(viewU,si,co,2*F/W,2*F/H);gl.uniform2f(tiltU,cos(alt),sin(alt))
+}
+function print27(){
+ let age=time-shotTime27
+ if(!photo27||age<0||age>1.65||v!==4)return
+ let size=min(218,W*.208,H*.26),alpha=ease(0,.13,age)*(1-ease(1.3,1.65,age))
+ ctx.save();ctx.globalAlpha=alpha;ctx.translate(W*.195,H*.52+20*(1-alpha));ctx.rotate(-.098)
+ ctx.scale(size/190,size/190)
+ ctx.shadowColor='#17293780';ctx.shadowBlur=14;ctx.fillStyle='#fff7df'
+ ctx.fillRect(-102,-106,204,226);ctx.shadowBlur=0
+ ctx.drawImage(photo27,-95,-99,190,190)
+ ctx.fillStyle='#183342';ctx.font='bold 12px system-ui';ctx.textAlign='center'
+ ctx.fillText('KADAL BAY   /   AIR MAIL',0,110)
+ ctx.restore()
+}
+function isFull27(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
+function screenButton27(compact=false){
+ if(!document.documentElement?.requestFullscreen&&!document.documentElement?.webkitRequestFullscreen)return ''
+ let label=isFull27()?'Exit fullscreen':'Fullscreen'
+ return '<button type="button" class="expand27" title="'+label+' (Z)" aria-label="'+label+'" onclick="toggleFull27()">'+icon23(isFull27()?'shrink':'expand')+(compact?'':'<span>'+label+'</span><kbd>Z</kbd>')+'</button>'
+}
+async function toggleFull27(){
+ let root=document.documentElement,exit=isFull27(),action=exit?(document.exitFullscreen||document.webkitExitFullscreen):(root?.requestFullscreen||root?.webkitRequestFullscreen)
+ try{
+ if(!action)throw Error()
+ await action.call(exit?document:root)
+ }catch{
+ let note=document.createElement('div');note.className='fallback27';note.textContent='Fullscreen unavailable here. Try F11 in your browser.'
+ document.body.appendChild(note);setTimeout(()=>note.remove(),3000)
+ }
+}
+function refresh27(){
+ document.querySelectorAll('.expand27').forEach(b=>{b.outerHTML=screenButton27(!b.querySelector('span'))})
+ window.drawn=false
+}
+document.addEventListener('fullscreenchange',refresh27)
+document.addEventListener('webkitfullscreenchange',refresh27)
+
+
 let trick26=null,land26=0
 function pop26(pad){
- if(v!==1&&v!==2)return
- let name=v===2?(pad?'360 flip':'Kickflip'):(pad?'360 tabletop':'Tabletop')
- trick26={v,pad,name,side:keys.a?-1:1,elapsed:0,duration:max(.01,vy/7)}
+ if(v===5||v===0&&!pad)return
+ let flip=v===0?nextFlip27:0
+ if(flip)nextFlip27*=-1
+ let name=v===0?(flip>0?'Frontflip':'Backflip'):v===4?'Air selfie':v===3?'No hands':v===2?(pad?'360 flip':'Kickflip'):(pad?'360 tabletop':'Tabletop')
+ trick26={v,pad,name,flip,side:keys.a?-1:1,elapsed:0,duration:max(.01,vy/7)}
  if(v===2)shot19('pop','ground',.56,.98+Math.random()*.07)
  say(name);nt=trick26.duration
 }
@@ -2116,6 +2187,11 @@ function stuntPose26(){
  let q=clamp(t.elapsed/t.duration,0,1)
  let lift=ease(.012,.29,q)*(1-ease(.67,.935,q))
  let spin=2*PI*t.side*ease(.14,.805,q)
+ if(v===0||v===3||v===4){
+ if(q>=.95)return null
+ let angle=v===0?t.flip*2*PI*ease(.055,.9,q):0
+ return {lift,side:t.side,cy:1,sy:0,cr:1,sr:0,cp:cos(angle),sp:sin(angle)}
+ }
  let yaw=t.pad?spin:0
  let lean=v===1?t.side*.91*lift:spin
  let pitch=-(v===1?.34:.22)*sin(2*PI*q)*sin(PI*q)
@@ -2125,7 +2201,7 @@ function stuntPose26(){
 }
 // Transform the finished mesh, including independent wheels, in rider-local space.
 function rotate26(start,end,p){
- let pivot=v===1?.835:.113
+ let pivot=v===0?1.04:v===1?.835:.113
  for(let i=start*12;i<end*12;i+=12){
   for(let j=0;j<=8;j+=8){
    let n=i+j,dx=vertices[n]-(j?0:x),dz=vertices[n+2]-(j?0:z)
@@ -2140,7 +2216,7 @@ function rotate26(start,end,p){
 }
 
 
-function resetMotion(){trick26=null;land26=0;reset25();if(audio18){audio18.step=0;audio18.nextStep21=0}motion15=wheel15=null;bank=crank=roll=stride=kick=power=pedalRate=0;kicking=false}
+function resetMotion(){shotTime27=-10;trick26=null;land26=0;reset25();if(audio18){audio18.step=0;audio18.nextStep21=0}motion15=wheel15=null;bank=crank=roll=stride=kick=power=pedalRate=0;kicking=false}
 function animateRide(dt,travel,drive,oldSpeed,impact){
 let pace=abs(travel)/max(.001,dt)
 suspension15(dt,travel,oldSpeed,impact)
@@ -2679,7 +2755,7 @@ gl.enableVertexAttribArray(mat10);gl.vertexAttribPointer(mat10,4,gl.FLOAT,false,
 gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,avatarI);gl.drawElements(gl.TRIANGLES,ic,gl.UNSIGNED_SHORT,0);gl.disableVertexAttribArray(mat10)}
 function sculpt(){
 const gait=v===0?pose25():null
-let yaw=bank*.49+.043*sin(time*1.6),hf=0,hy=0,onHead=false
+let yaw=(v===4?.52*(stuntPose26()?.lift||0):0)+bank*.49+.043*sin(time*1.6),hf=0,hy=0,onHead=false
 const tau=2*PI,viewX=-sin(look),viewZ=-cos(look),viewY=sin(alt+.11)
 let lx=-.485*cs-.817*sn,lz=-.485*sn+.817*cs
 let hx=lx+viewX,hyL=.32+viewY,hz=lz+viewZ,hh=hypot(hx,hyL,hz)||1
@@ -3057,7 +3133,9 @@ pivot=hip
 bodyBank=bank+(v===2?-.091*outside:v===1?.038*sin(crank)*min(1,abs(pedalRate)/3):0)
 bodyPitch=v===2?.12+.17*plant+.11*power:v===1?.055*min(1,abs(speed)/5):v===3?.045*min(1,abs(speed)/8):0
 bodyPitch+=motion15.tilt.offset
-if(stunt){bodyPitch+=.13*tuck;bodyBank-=(v===1?.46:.12)*tuck*stunt.side}
+if(stunt&&v===0)bodyPitch+=.34*tuck
+if(stunt&&v===3)bodyPitch-=.145*tuck
+if(stunt&&(v===1||v===2)){bodyPitch+=.13*tuck;bodyBank-=(v===1?.46:.12)*tuck*stunt.side}
 if(gait){bodyPitch+=gait.lean;bodyBank+=gait.roll}
 
 const teal=0x25847f,edge=0x155458,light=0x5fb1a2,cloth=0xf2c694,crease=0xb17d58,leather=0x332b30,skin6=0xed9862,cream=0xffedc6
@@ -3114,7 +3192,35 @@ hand=[s*(.53+.117*outside+abs(bank)*.26),hip+.092+.23*outside+s*bank*.41,seat+.1
 if(v===2){hand[1]+=.222*tuck;elbow[1]+=.163*tuck}
 if(v===4){hand=[s*.283,1.115,.696];elbow=[s*.327,1.065,.41];tube([0,1.09,.706],[s*.311,1.115,.696],.026,.026,leather)}
 if(v===1||v===3){hand=[s*.346*cos(steering)-.059*sin(steering),1.094,.49-s*.346*sin(steering)];elbow=[s*.331,hip+.315,.171]}
-if(gait){({elbow,hand}=arm25(s,gait,shoulder))}
+if(gait){
+ ({elbow,hand}=arm25(s,gait,shoulder))
+ if(tuck){elbow=blend(elbow,[s*.302,hip+.215,.18],tuck);hand=blend(hand,[s*.205,hip+.015,.382],tuck)}
+}
+if(v===3&&tuck){
+ let reach=ease(0,1,tuck)
+ elbow=blend(elbow,[s*.485,hip+.555,seat+.084],reach)
+ hand=blend(hand,[s*.765,hip+.662,seat+.055],reach)
+ hand[1]+=.23*sin(PI*reach);elbow[0]+=s*.108*sin(PI*reach)
+}
+if(v===4&&s===1&&tuck){
+ elbow=blend(elbow,[.382,1.32,.538],tuck)
+ hand=blend(hand,[.346,1.48,.831],tuck)
+ let [u,h,w]=hand,size=ease(.03,.52,tuck)
+ if(size>.01){
+ let start=vc
+ panel(u,h+.079*size,w+.032,.123*size,.23*size,.021*size,.009*size,0x132939)
+ panel(u,h+.079*size,w+.044,.11*size,.218*size,.008*size,.003*size,0xf47830)
+ panel(u,h+.079*size,w+.019,.106*size,.202*size,.007*size,.003*size,0x75d9df)
+ for(let j=0;j<2;j++)oval(u-.032*size,h+(.155-.031*j)*size,w+.05,.014*size,.014*size,.007*size,0x183343,8)
+ let c=cos(.52*tuck),b=sin(.52*tuck)
+ for(let i=start*12;i<vc*12;i+=12){
+ let U=vertices[i]-x,Z=vertices[i+2]-z,du=U*cs-Z*sn-u,dw=U*sn+Z*cs-w
+ let ux=u+c*du+b*dw,wz=w+c*dw-b*du
+ vertices[i]=x+ux*cs+wz*sn;vertices[i+2]=z-ux*sn+wz*cs
+ let nx=vertices[i+8],nz=vertices[i+10];vertices[i+8]=c*nx+b*nz;vertices[i+10]=c*nz-b*nx
+ }
+ }
+}
 oval(...shoulder,.091,.087,.099,teal,14)
 shapeLimb(shoulder,elbow,[[0,.09],[.21,.098],[.525,.084],[.69,.079],[.76,.087],[.885,.081],[1,.079]],teal)
 oval(...elbow,.081,.081,.081,teal,10)
@@ -3146,7 +3252,7 @@ let h=chest+.798,f=seat+lean+.028
 oval(0,h-.172,f-.038,.087,.118,.089,0xc77851,16)
 head(h,f)
 loft(0,h,f,[[-.183,.008,.013,.063],[-.172,.060,.076,.051],[-.145,.102,.109,.033],[-.108,.132,.133,.018],[-.064,.153,.149,.009],[-.027,.161,.159,.004],[.016,.164,.164,0],[.069,.163,.156,-.008],[.132,.139,.127,-.013],[.175,.073,.069,-.01],[.18,.001,.001,0]],0xffaf78,28)
-const blink=1-.96*max(0,1-abs(time%4.15-2)*12)
+const blink=v===4&&tuck>.5?1:1-.96*max(0,1-abs(time%4.15-2)*12)
 for(let i of [-1,1]){
 oval(i*.164,h-.039,f-.008,.034,.054,.03,0xe38c60,12)
 oval(i*.179,h-.04,f+.012,.015,.034,.016,0xc5654d,10)
@@ -3235,7 +3341,7 @@ if(playing&&mode!==2&&target&&item===3){
  oval(X,Y-.225,Z,.022,.025,.021,color,7)
  }
 }
-if(stunt&&v===1)rotate26(0,vc,stunt)
+if(stunt&&(v===0||v===1))rotate26(0,vc,stunt)
 model=false
 }
 function ribbon(){
@@ -3804,14 +3910,14 @@ part8('pallet',b,.125,d,1.04,.137,.91,[0x995532])
 part8('box',b,.262,d,.8,.64,.65,[0xd47932,0xffdf93],.23)
 for(let j=0;j<12;j++)box(b+2.4*sin(j*PI/6),.13,d+2.4*cos(j*PI/6),.09,.6+.25*sin(j+time*4),.09,0xffbb16)
 }
-rider();uploadAvatar();let dyn=upload20(arr);pack11();lightMap(dyn);capture9(camX,camH,camZ,si,co);gl.uniform4f(uni('contact'),x,z,y+[0,0,0,0,0,.58][v],[.08,.66,.34,.66,.72,.3][v]);gl.uniform2f(uni('axle'),sin(a),cos(a));reflect14(dyn,camX,camH,camZ,si,co);if(!gold13)backdrop();draw(sea);draw(town)
+rider();uploadAvatar();let dyn=upload20(arr);pack11();lightMap(dyn);snapshot27(camX,camH,camZ,si,co);capture9(camX,camH,camZ,si,co);gl.uniform4f(uni('contact'),x,z,y+[0,0,0,0,0,.58][v],[.08,.66,.34,.66,.72,.3][v]);gl.uniform2f(uni('axle'),sin(a),cos(a));reflect14(dyn,camX,camH,camZ,si,co);if(!gold13)backdrop();draw(sea);draw(town)
 for(let [b,d,buf] of chunks)if(hypot(x-b,z-d)<137&&(b-x)*si+(d-z)*co> -47)draw(buf)
 for(let buf of near8.values())draw(buf);
 if(inspect12&&playing)debugTraffic12();draw(dyn);drawAvatar();draw11(false,camX,camH,camZ,si,co);
 if(gold13){gl.uniform1i(uni('skyPass'),1);gl.depthMask(false);draw(skyQuad13);gl.depthMask(true);gl.uniform1i(uni('skyPass'),0)}
 draw17(camX,camH,camZ,si,co)
 ctx.clearRect(0,0,W,H)
-if(playing&&!paused){if(inspect12)readouts12(camX,camH,camZ,si,co);display()}
+if(playing&&!paused){if(inspect12)readouts12(camX,camH,camZ,si,co);display();print27()}
 }
 // Traffic inspection. These ribbons are drawn in the road depth pass, never into the shadows.
 let debugBuffers12=null
