@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V28</title><link rel="canonical" href="https://dev-singhal.github.io/deliver-anyway/">
+<!doctype html><html><head><meta charset=utf-8><meta name="viewport" content="width=device-width, viewport-fit=cover,initial-scale=1,user-scalable=no"><title>Deliver Anyway • Kadal Bay · V29</title><link rel="canonical" href="https://dev-singhal.github.io/deliver-anyway/">
 <meta name="description" content="Race through Kadal Bay, pull off midair tricks and deliver everything from pizza to a live monkey. Play free in your browser.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Deliver Anyway • An open-world delivery game">
@@ -156,4 +156,87 @@ article{padding:18px}.ride23{gap:6px;font-size:13px}.ride23 span{font-size:10px}
 @font-face{font-family:Impact;src:local("Impact");font-weight:700 1000}h1,h2,.launch,.go,.payout23,#spd strong{letter-spacing:.018em}h1,h1 em{letter-spacing:.008em;-webkit-text-stroke:0}.sound19{background:#081e2d!important}.screen23{touch-action:pan-y}.try23{display:flex;gap:5px}.try23 button:first-child{min-width:0;padding-inline:8px;background:#1d4054;color:white}.status23 svg{width:44px;height:12px}.spec23{flex-wrap:wrap}@media(max-width:490px){.ride23>span{display:none}.ride23{grid-template-columns:auto 1fr auto}}.titleFull27{position:relative;margin-bottom:14px}.expand27{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#102b3bec;color:#fff6d9;font-size:14px;padding:9px 13px}.expand27 .ico{color:var(--mint);width:18px;height:18px}.fallback27{position:fixed;z-index:60;top:20px;left:50%;transform:translateX(-50%);background:#132838;color:white;border-radius:12px;padding:14px}
 @media(max-height:640px){.titleFull27{position:absolute;left:calc(100% + 12px);top:20px}.titleFull27 span,.titleFull27 kbd{display:none}}
 @media(max-width:550px){.titleFull27{position:static;margin-bottom:4px}.titleFull27 button{padding:6px}}
-</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script src="./game-v28.js"></script></body></html>
+.tools29,.guide29{display:none}
+.mobile29{--t:max(9px,env(safe-area-inset-top));--b:max(12px,env(safe-area-inset-bottom));--l:max(12px,env(safe-area-inset-left));--r:max(12px,env(safe-area-inset-right));--pad:clamp(108px,min(32vw,34dvh),148px);--key:clamp(48px,min(14vw,16dvh),64px);-webkit-tap-highlight-color:transparent;-webkit-user-select:none;overscroll-behavior:none}
+.mobile29 body{position:fixed;inset:0;overscroll-behavior:none}
+.mobile29 #ui,.mobile29 #ui:has(.intro){padding:var(--t) var(--r) var(--b) var(--l)}
+.mobile29 article{max-height:100%;max-width:100%;overscroll-behavior:contain}
+.mobile29 .phone23{height:min(100%,824px);max-width:calc(100% - 6px)}
+.mobile29 .screen23{min-height:0;overscroll-behavior:contain}
+.mobile29 .intro{max-width:100%}
+.mobile29 .titleFull27{position:fixed;right:var(--r);left:auto;top:var(--t)}
+.mobile29 .expand27 kbd,.mobile29 #hud kbd,.mobile29 #controls23,.mobile29 #fleet,.mobile29 #hud .radar23 button,.mobile29 #hud .wallet23 b,.mobile29 .wallet23 .expand27,.mobile29 #legend12{display:none}
+.mobile29 #hud .radar23{top:var(--t);left:var(--l)}
+.mobile29 #map{width:clamp(66px,min(20vw,24dvh),105px);border-width:3px}
+.mobile29 #hud .wallet23{top:var(--t);right:var(--r);background:none;border:none;box-shadow:none;padding:0;flex-direction:column-reverse;font-size:12px;gap:3px;color:#ffe690;text-shadow:0 1px 4px #111,0 1px 2px #111}
+.mobile29 #hud .wallet23 button{width:44px;height:44px;background:var(--glass);border-radius:50%}
+.mobile29 #goal{top:var(--t);width:min(52vw,290px);max-width:none;font-size:12px;line-height:1.22;padding:7px 5px;border-radius:13px}
+.mobile29 #goal small,.mobile29 #goal span,.mobile29 .challenge23{font-size:10px;letter-spacing:.15px}
+.mobile29 #goal strong{font-size:14px;margin:2px 0}
+.mobile29 #hud .dock23{top:calc(var(--t) + 69px);right:var(--r);left:auto;bottom:auto;transform:none;flex-direction:column;gap:6px}
+.mobile29 #hud .dock23 button{font-size:0;padding:0;gap:0;justify-content:center;width:44px;height:44px;border-radius:50%}
+.mobile29 .dock23 .ico{width:22px;height:22px}
+.mobile29 #touch{display:block;position:absolute;inset:0;width:auto;padding:0;z-index:2;pointer-events:none}
+#stick29{position:absolute;bottom:calc(var(--b) + 9px);left:calc(var(--l) + 7px);height:var(--pad);width:var(--pad);display:grid;place-items:center;border:2px solid #fff8e5ac;border-radius:50%;background:radial-gradient(circle,#12293a80 47%,#0b2036a8 49%);box-shadow:0 4px 12px #06172e40,inset 0 0 0 5px #ffffff14;pointer-events:auto}
+#stick29:before,#stick29:after{content:'';position:absolute;inset:8px;clip-path:polygon(50% 0,55% 7%,45% 7%,50% 0,50% 100%,55% 93%,45% 93%,50% 100%);background:#fffc}
+#stick29:after{transform:rotate(90deg)}
+#knob29{position:absolute;z-index:1;width:41%;height:41%;border-radius:50%;background:radial-gradient(circle at 38% 30%,#fbffef,#9defda);border:3px solid #fff9;box-shadow:0 4px 0 #41877d,0 6px 15px #03102470}
+#actions29{position:absolute;right:var(--r);bottom:calc(var(--b) + 6px);display:grid;grid-template-columns:var(--key) calc(var(--key) * 1.24);grid-template-rows:repeat(2,var(--key));gap:9px;align-items:center}
+.mobile29 #hud #touch button{display:flex;flex-direction:column;gap:2px;justify-content:center;align-items:center;border:2px solid #fff9;border-radius:50%;width:100%;height:100%;padding:0;background:#102b3cdc;box-shadow:0 3px 0 #0d2334b0;font-size:10px;line-height:1;transition:transform .08s}
+#actions29 svg{width:42%;height:42%;fill:none;stroke:currentColor;stroke-width:2.25;stroke-linejoin:round;stroke-linecap:round}
+.mobile29 #hud #touch :is(.jump29,.up29){grid-column:2;grid-row:1/3;height:calc(var(--key)*1.24);background:#ffcf48;color:#102434;font-size:12px}
+.mobile29 #hud #touch .use29{color:#8effdb}
+.mobile29 #hud #touch button.pressed29{transform:scale(.9);box-shadow:0 0 0 4px #fff8}
+.mobile29 #hud .dash23{bottom:calc(var(--b) + var(--pad) + 20px);left:var(--l)}
+.mobile29 #spd{font-size:9px;padding:4px 9px;min-width:0;border-radius:10px;line-height:1.1}
+.mobile29 #spd small,.mobile29 #spd span{font-size:9px;letter-spacing:.3px}
+.mobile29 #spd strong{font-size:21px}
+.mobile29 #hud #act{bottom:calc(var(--b) + var(--pad) + 24px);padding:10px 14px;background:#78f4cf;color:#0c2634;min-height:44px;font-size:14px}
+.mobile29 #toast{top:calc(var(--t) + 108px);transform:translateX(-50%);max-width:56vw;white-space:normal;text-align:center;font-size:11px;padding:6px}
+.mobile29 #city{padding:var(--t) var(--r) var(--b) var(--l)}
+.mobile29 #city canvas{width:min(91vw,100dvh - var(--t) - var(--b) - 98px);height:auto;justify-self:center}
+.mobile29 #city p{font-size:11px}
+.mobile29 .tools29{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0}
+.mobile29 .tools29 button{padding:8px;min-height:42px;font-size:13px}
+.mobile29 .guide29{display:block}
+.mobile29 .duo button,.mobile29 .close23{min-height:42px}
+.mobile29 .ride23{gap:5px}
+@media(orientation:landscape){
+.mobile29 #hud .dock23{flex-direction:row;top:var(--t);right:calc(var(--r) + 51px)}
+.mobile29 #goal{width:min(39vw,280px)}
+.mobile29 #hud .dash23{bottom:var(--b);left:50%;transform:translateX(-50%)}
+.mobile29 #spd{display:flex;gap:6px;align-items:center}
+.mobile29 #hud #act{bottom:calc(var(--b) + 42px)}
+.mobile29 #toast{top:calc(var(--t) + 87px);max-width:45vw}
+.mobile29 .intro{width:min(51vw,340px)}.mobile29 .titleFull27 span{display:none}
+.mobile29 .phone23{width:min(520px,96vw)}.mobile29 .status23{display:none}
+.mobile29 .phone23 .screen23{padding-top:6px}
+}
+@media(max-height:360px){.mobile29 .intro h1{font-size:12dvh}.mobile29 .career{padding:2px 0}.mobile29 .launch{padding:7px}.mobile29 .duo{margin:6px 0}}
+@media(max-width:360px){.mobile29 #goal{left:53%}.mobile29 .ride23 kbd{display:none}.mobile29 .ride23{grid-template-columns:1fr auto}.mobile29 article:not(.phone23){padding:13px}.mobile29 #spd span{max-width:76px;display:block}}
+.mobile29 #hud .wallet23 button.expand27{display:none}
+.mobile29 .intro{filter:none;margin-left:8px;max-width:calc(100% - 16px)}
+.mobile29 .stamp{padding-left:6px;font-size:11px;letter-spacing:1px}
+.mobile29 .titleFull27{z-index:3}
+.mobile29 .titleFull27 button{min-height:42px}
+.mobile29 #hud #city button{min-height:42px}
+.mobile29 #hud .radar23{z-index:1}
+.mobile29 #hud #goal{height:auto}
+.mobile29 #pin{z-index:0}
+.mobile29 #ui button:hover,.mobile29 #hud #touch button:hover{transform:none}
+.mobile29 #hud #touch button.pressed29:hover{transform:scale(.9)}
+@media(max-width:610px) and (orientation:landscape){
+.mobile29 #hud .dock23{right:var(--r);top:calc(var(--t) + 66px)}
+.mobile29 #hud #goal{width:40vw}
+}
+@media(max-height:490px) and (orientation:landscape){
+.mobile29 #hud #toast{top:calc(var(--t) + 84px);font-size:10px;max-width:40vw;padding:4px}
+.mobile29 #hud #pin{font-size:10px;padding:3px 8px}
+.mobile29 #goal{padding:4px}.mobile29 #goal strong{font-size:13px}
+}
+@media(max-height:640px) and (orientation:portrait){.mobile29 .intro h1{font-size:16vw}.mobile29 .hint23{display:none}}
+@media(max-width:375px){.mobile29 .intro .duo button{font-size:12px;padding-inline:4px}.mobile29 #hud #goal{left:53%;width:51vw}}
+@media(max-width:335px){.mobile29 #hud #goal{left:53%;width:49vw}}
+
+
+</style></head><body><canvas id="sky"></canvas><canvas id="world"></canvas><canvas id="fx"></canvas><div id="hud"></div><div id="ui"></div><script src="./game-v29.js"></script></body></html>
